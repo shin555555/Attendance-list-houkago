@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# 環境・一時ファイル
+.env
+*.tmp
+*.log
+~$*
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# エディタ
+.vscode/
+*.swp
+*.swo
+
+# LibreOffice ロックファイル
+.~lock.*
+
+# バックアップファイル
+*.bak
